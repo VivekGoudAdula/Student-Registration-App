@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flask Cloud Application</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav>
+    <h2>CloudLab 9</h2>
+    <a href="/" class="nav-link">Home</a>
+</nav>
+
+<main class="form-container">
+
+    <p class="tag">EXPERIMENT 03</p>
+
+    <h1>Python Flask Cloud Application</h1>
+
+    <p>
+        This application demonstrates the deployment of a
+        Python Flask application on a cloud hosting platform.
+    </p>
+
+    <div class="result">
+        <h2>Application Status</h2>
+        <p>Flask application is running successfully!</p>
+    </div>
+
+    <h2>Available Flask Routes</h2>
+
+    <div class="route-card">
+        <h3>Home Route</h3>
+        <p>Displays the main cloud application dashboard.</p>
+        <a href="/">Open Home</a>
+    </div>
+
+    <div class="route-card">
+        <h3>About Route</h3>
+        <p>Displays application information in JSON format.</p>
+        <a href="/about">Visit /about</a>
+    </div>
+
+    <div class="route-card">
+        <h3>Health Check Route</h3>
+        <p>Checks whether the Flask application is running.</p>
+        <a href="/health">Visit /health</a>
+    </div>
+
+    <div class="route-card">
+        <h3>REST API Route</h3>
+        <p>Returns student records in JSON format.</p>
+        <a href="/api/students">Visit /api/students</a>
+    </div>
+
+</main>
+
+</body>
+</html>
